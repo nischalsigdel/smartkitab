@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FBF9F5;
+  --color-parchment: #F2EDE4;
+  --color-surface: #FFFFFF;
+  --color-ink: #191815;
+  --color-ink-secondary: #524E48;
+  --color-ink-muted: #7A746B;
+  --color-hairline: #DFD8CC;
+  --color-forest: #1C4532;
+  --color-forest-hover: #143325;
+  --color-burgundy: #7C2D28;
+}
+
+:root {
+  --sk-paper: #FBF9F5;
+  --sk-parchment: #F2EDE4;
+  --sk-surface: #FFFFFF;
+  --sk-ink: #191815;
+  --sk-ink-secondary: #524E48;
+  --sk-ink-muted: #7A746B;
+  --sk-hairline: #DFD8CC;
+  --sk-forest: #1C4532;
+  --sk-burgundy: #7C2D28;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--sk-paper);
+    color: var(--sk-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--sk-forest);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

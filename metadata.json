@@ -1,0 +1,6 @@
+{
+  "name": "Smart Kitab 2.0",
+  "description": "Multi-vendor editorial bookstore marketplace for new and used books with COD checkout and commission ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
